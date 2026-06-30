@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 🔥 GLOBAL */
+html {
+  scroll-behavior: smooth;
+  background: black;
+}
+
+body {
+  margin: 0;
+  background: #000000;
+  color: white;
+  font-family: system-ui, sans-serif;
+  overflow: hidden;
+}
+
+/* 🔥 HIDE SCROLLBAR */
+::-webkit-scrollbar {
+  width: 0px;
+  height: 0px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: transparent;
+}
+
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
